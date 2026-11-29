@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.zip
+~$*
+
+# Exclude bulk raw dataset images from git push (available locally in PlantVillage/)
+PlantVillage/

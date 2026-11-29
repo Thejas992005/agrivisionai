@@ -1,0 +1,93 @@
+{
+  "full_plantvillage_classes": 38,
+  "full_plantvillage_species": 14,
+  "full_plantvillage_images": 54304,
+  "tomato_classes": 10,
+  "tomato_total_images": 18160,
+  "tomato_healthy_images": 1591,
+  "tomato_diseased_images": 16569,
+  "subset_total_images": 2000,
+  "subset_healthy_images": 200,
+  "subset_diseased_images": 1800,
+  "image_formats": {
+    ".jpg": 18159,
+    ".jpeg": 1
+  },
+  "checked_subset_dimensions": {
+    "256x256x3": 2000
+  },
+  "checked_subset_corrupt": 0,
+  "checked_subset_exact_duplicates": 0,
+  "class_table": [
+    {
+      "class_name": "Tomato___Bacterial_spot",
+      "display_name": "Bacterial spot",
+      "category": "Diseased",
+      "full_count": 2127,
+      "subset_count": 200
+    },
+    {
+      "class_name": "Tomato___Early_blight",
+      "display_name": "Early blight",
+      "category": "Diseased",
+      "full_count": 1000,
+      "subset_count": 200
+    },
+    {
+      "class_name": "Tomato___Late_blight",
+      "display_name": "Late blight",
+      "category": "Diseased",
+      "full_count": 1909,
+      "subset_count": 200
+    },
+    {
+      "class_name": "Tomato___Leaf_Mold",
+      "display_name": "Leaf Mold",
+      "category": "Diseased",
+      "full_count": 952,
+      "subset_count": 200
+    },
+    {
+      "class_name": "Tomato___Septoria_leaf_spot",
+      "display_name": "Septoria leaf spot",
+      "category": "Diseased",
+      "full_count": 1771,
+      "subset_count": 200
+    },
+    {
+      "class_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "display_name": "Spider mites Two-spotted spider mite",
+      "category": "Diseased",
+      "full_count": 1676,
+      "subset_count": 200
+    },
+    {
+      "class_name": "Tomato___Target_Spot",
+      "display_name": "Target Spot",
+      "category": "Diseased",
+      "full_count": 1404,
+      "subset_count": 200
+    },
+    {
+      "class_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "display_name": "Tomato Yellow Leaf Curl Virus",
+      "category": "Diseased",
+      "full_count": 5357,
+      "subset_count": 200
+    },
+    {
+      "class_name": "Tomato___Tomato_mosaic_virus",
+      "display_name": "Tomato mosaic virus",
+      "category": "Diseased",
+      "full_count": 373,
+      "subset_count": 200
+    },
+    {
+      "class_name": "Tomato___healthy",
+      "display_name": "healthy",
+      "category": "Healthy",
+      "full_count": 1591,
+      "subset_count": 200
+    }
+  ]
+}

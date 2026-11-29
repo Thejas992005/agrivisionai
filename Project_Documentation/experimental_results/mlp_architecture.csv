@@ -1,0 +1,14 @@
+layer,type,input_shape,output_shape,trainable_params
+net.0,Linear,"(3072,)","(512,)",1573376
+net.1,BatchNorm1d,"(512,)","(512,)",1024
+net.2,ReLU,"(512,)","(512,)",0
+net.3,Dropout,"(512,)","(512,)",0
+net.4,Linear,"(512,)","(256,)",131328
+net.5,BatchNorm1d,"(256,)","(256,)",512
+net.6,ReLU,"(256,)","(256,)",0
+net.7,Dropout,"(256,)","(256,)",0
+net.8,Linear,"(256,)","(128,)",32896
+net.9,BatchNorm1d,"(128,)","(128,)",256
+net.10,ReLU,"(128,)","(128,)",0
+net.11,Dropout,"(128,)","(128,)",0
+net.12,Linear,"(128,)","(10,)",1290

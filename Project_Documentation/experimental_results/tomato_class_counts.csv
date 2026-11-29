@@ -1,0 +1,11 @@
+class_name,display_name,category,full_count,subset_count
+Tomato___Bacterial_spot,Bacterial spot,Diseased,2127,200
+Tomato___Early_blight,Early blight,Diseased,1000,200
+Tomato___Late_blight,Late blight,Diseased,1909,200
+Tomato___Leaf_Mold,Leaf Mold,Diseased,952,200
+Tomato___Septoria_leaf_spot,Septoria leaf spot,Diseased,1771,200
+Tomato___Spider_mites Two-spotted_spider_mite,Spider mites Two-spotted spider mite,Diseased,1676,200
+Tomato___Target_Spot,Target Spot,Diseased,1404,200
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,Diseased,5357,200
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,Diseased,373,200
+Tomato___healthy,healthy,Healthy,1591,200

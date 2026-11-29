@@ -1,0 +1,98 @@
+[
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Tomato_Yellow_Leaf_Curl_Virus\\02cb40d6-550a-42fb-99ce-247e4406a322___UF.GRC_YLCV_Lab 02991.JPG",
+    "filename": "02cb40d6-550a-42fb-99ce-247e4406a322___UF.GRC_YLCV_Lab 02991.JPG",
+    "actual": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "predicted": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "confidence": 100.0,
+    "correct": true
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Target_Spot\\15e6ea48-3815-4e37-a901-e2fbeea1b78c___Com.G_TgS_FL 7870.JPG",
+    "filename": "15e6ea48-3815-4e37-a901-e2fbeea1b78c___Com.G_TgS_FL 7870.JPG",
+    "actual": "Tomato___Target_Spot",
+    "predicted": "Tomato___Target_Spot",
+    "confidence": 97.46,
+    "correct": true
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Early_blight\\2419fd79-cda0-4ba4-be14-31c92a2e91dd___RS_Erly.B 8255.JPG",
+    "filename": "2419fd79-cda0-4ba4-be14-31c92a2e91dd___RS_Erly.B 8255.JPG",
+    "actual": "Tomato___Early_blight",
+    "predicted": "Tomato___Early_blight",
+    "confidence": 81.43,
+    "correct": true
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Late_blight\\0f67214c-eede-4292-b731-30ef1c47b7b6___RS_Late.B 4902.JPG",
+    "filename": "0f67214c-eede-4292-b731-30ef1c47b7b6___RS_Late.B 4902.JPG",
+    "actual": "Tomato___Late_blight",
+    "predicted": "Tomato___Late_blight",
+    "confidence": 74.51,
+    "correct": true
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Spider_mites Two-spotted_spider_mite\\0e05cc2b-1209-4a5a-9ae1-26b3dd13204b___Com.G_SpM_FL 8428.JPG",
+    "filename": "0e05cc2b-1209-4a5a-9ae1-26b3dd13204b___Com.G_SpM_FL 8428.JPG",
+    "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "confidence": 86.04,
+    "correct": true
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Late_blight\\10bdda57-bfe5-4403-a4c6-a1211d4f348e___GHLB_PS Leaf 20 Day 8.jpg",
+    "filename": "10bdda57-bfe5-4403-a4c6-a1211d4f348e___GHLB_PS Leaf 20 Day 8.jpg",
+    "actual": "Tomato___Late_blight",
+    "predicted": "Tomato___Late_blight",
+    "confidence": 99.91,
+    "correct": true
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Septoria_leaf_spot\\1a02cfc4-375a-4be1-82a6-fa7ec5117ced___Matt.S_CG 6049.JPG",
+    "filename": "1a02cfc4-375a-4be1-82a6-fa7ec5117ced___Matt.S_CG 6049.JPG",
+    "actual": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "confidence": 99.61,
+    "correct": true
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Spider_mites Two-spotted_spider_mite\\04b0cccf-da6f-4ad8-9ff9-0055170a990c___Com.G_SpM_FL 1284.JPG",
+    "filename": "04b0cccf-da6f-4ad8-9ff9-0055170a990c___Com.G_SpM_FL 1284.JPG",
+    "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "confidence": 93.84,
+    "correct": true
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Septoria_leaf_spot\\0a95b5b7-7bfb-4201-9320-dae33498081a___JR_Sept.L.S 2482.JPG",
+    "filename": "0a95b5b7-7bfb-4201-9320-dae33498081a___JR_Sept.L.S 2482.JPG",
+    "actual": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Tomato_mosaic_virus",
+    "confidence": 64.93,
+    "correct": false
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Early_blight\\1f4c6478-a39b-4974-aeef-3fcfa5ea69a6___RS_Erly.B 7385.JPG",
+    "filename": "1f4c6478-a39b-4974-aeef-3fcfa5ea69a6___RS_Erly.B 7385.JPG",
+    "actual": "Tomato___Early_blight",
+    "predicted": "Tomato___Bacterial_spot",
+    "confidence": 74.76,
+    "correct": false
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Early_blight\\22b8de0e-636d-4407-a270-ef3614c33227___RS_Erly.B 8257.JPG",
+    "filename": "22b8de0e-636d-4407-a270-ef3614c33227___RS_Erly.B 8257.JPG",
+    "actual": "Tomato___Early_blight",
+    "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "confidence": 64.28,
+    "correct": false
+  },
+  {
+    "path": "c:\\Users\\physi\\OneDrive\\Desktop\\new agrivision ai\\plant-disease-detection\\PlantVillage\\color\\Tomato___Leaf_Mold\\2d37debb-8e09-4461-8e58-a23a06b4722a___Crnl_L.Mold 8896.JPG",
+    "filename": "2d37debb-8e09-4461-8e58-a23a06b4722a___Crnl_L.Mold 8896.JPG",
+    "actual": "Tomato___Leaf_Mold",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "confidence": 54.14,
+    "correct": false
+  }
+]

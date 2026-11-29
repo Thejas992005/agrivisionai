@@ -1,0 +1,29 @@
+block,layer,type,input_shape,output_shape,trainable_params
+Features,features.0,Conv2d,"(3, 128, 128)","(32, 128, 128)",896
+Features,features.1,ReLU,"(32, 128, 128)","(32, 128, 128)",0
+Features,features.2,BatchNorm2d,"(32, 128, 128)","(32, 128, 128)",64
+Features,features.3,MaxPool2d,"(32, 128, 128)","(32, 64, 64)",0
+Features,features.4,Dropout2d,"(32, 64, 64)","(32, 64, 64)",0
+Features,features.5,Conv2d,"(32, 64, 64)","(64, 64, 64)",18496
+Features,features.6,ReLU,"(64, 64, 64)","(64, 64, 64)",0
+Features,features.7,BatchNorm2d,"(64, 64, 64)","(64, 64, 64)",128
+Features,features.8,Conv2d,"(64, 64, 64)","(64, 64, 64)",36928
+Features,features.9,ReLU,"(64, 64, 64)","(64, 64, 64)",0
+Features,features.10,BatchNorm2d,"(64, 64, 64)","(64, 64, 64)",128
+Features,features.11,MaxPool2d,"(64, 64, 64)","(64, 32, 32)",0
+Features,features.12,Dropout2d,"(64, 32, 32)","(64, 32, 32)",0
+Features,features.13,Conv2d,"(64, 32, 32)","(128, 32, 32)",73856
+Features,features.14,ReLU,"(128, 32, 32)","(128, 32, 32)",0
+Features,features.15,BatchNorm2d,"(128, 32, 32)","(128, 32, 32)",256
+Features,features.16,Conv2d,"(128, 32, 32)","(128, 32, 32)",147584
+Features,features.17,ReLU,"(128, 32, 32)","(128, 32, 32)",0
+Features,features.18,BatchNorm2d,"(128, 32, 32)","(128, 32, 32)",256
+Features,features.19,MaxPool2d,"(128, 32, 32)","(128, 16, 16)",0
+Features,features.20,Dropout2d,"(128, 16, 16)","(128, 16, 16)",0
+Features,features.21,AdaptiveAvgPool2d,"(128, 16, 16)","(128, 4, 4)",0
+Classifier,classifier.0,Flatten,"(128, 4, 4)","(2048,)",0
+Classifier,classifier.1,Linear,"(2048,)","(512,)",1049088
+Classifier,classifier.2,ReLU,"(512,)","(512,)",0
+Classifier,classifier.3,BatchNorm1d,"(512,)","(512,)",1024
+Classifier,classifier.4,Dropout,"(512,)","(512,)",0
+Classifier,classifier.5,Linear,"(512,)","(10,)",5130
